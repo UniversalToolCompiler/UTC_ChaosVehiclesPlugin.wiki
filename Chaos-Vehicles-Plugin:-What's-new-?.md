@@ -1,6 +1,6 @@
 # Introduction
 
-### Presentation:
+### Presentation
 
 Consider this plugin as a research project. The main idea was to learn the basics of vehicle simulation. 
 
@@ -12,7 +12,7 @@ This is an open-source plugin created with UE5.3 under the MIT license. You can 
 
 # Visual
 
-### Mechanical animation: 
+### Mechanical animations
 
 <p align="center">
 <img src="https://github.com/UniversalToolCompiler/UTC_ChaosVehiclesPlugin/blob/1.0-UE5.3/Resources/Gifs/MechanicalAnim.gif">
