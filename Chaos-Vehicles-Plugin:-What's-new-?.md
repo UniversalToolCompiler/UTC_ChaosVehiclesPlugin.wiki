@@ -93,3 +93,11 @@ The car stalls if its speed is too low and it's not in neutral gear.
 </p>
 
 # Fixe From Original
+
+### RPM clamping:
+
+Initially, the engine speed was clamped from idle speed to max speed, causing the RPM to lock at idle speed during low-speed.
+
+### RPM blocked at neutral gear:
+
+This allows the engine speed to decrease when in neutral gear.
