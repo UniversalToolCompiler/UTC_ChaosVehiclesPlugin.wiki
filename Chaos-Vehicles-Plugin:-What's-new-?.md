@@ -1,6 +1,6 @@
 # Introduction
 
-### Presentation
+### Presentation:
 
 Consider this plugin as a research project. The main idea was to learn the basics of vehicle simulation. 
 
@@ -10,7 +10,7 @@ This is an open-source plugin created with UE5.3 under the MIT license. You can 
 
 # Visual
 
-### Mechanical animations
+### Mechanical Animations:
 
 <p align="center">
 <img src="https://github.com/UniversalToolCompiler/UTC_ChaosVehiclesPlugin/blob/1.0-UE5.3/Resources/Gifs/MechanicalAnim.gif">
@@ -30,7 +30,7 @@ Animated mechanical parts:
 
 ## Wheels
 
-### Advanced Sphere Cast
+### Advanced Sphere Cast:
 
 This sphere cast is taking into account the wheel’s width and height: the sphere cast shape change its radius depending on whether the collision is detected on the wheel’s front or side. 
 
@@ -40,7 +40,7 @@ This sphere cast is taking into account the wheel’s width and height: the sphe
 
 *** 
 
-### Wheels stop in void
+### Wheels Stop in Void:
 
 <p align="center">
 <img src="https://github.com/UniversalToolCompiler/UTC_ChaosVehiclesPlugin/blob/1.0-UE5.3/Resources/Gifs/WheelStopInVoid.gif">
@@ -48,7 +48,7 @@ This sphere cast is taking into account the wheel’s width and height: the sphe
 
 ## Transmission
 
-### Manual Transmission
+### Manual Transmission:
 
 I have added a classic manual transmission and improvements from the original code. 
 
@@ -58,7 +58,7 @@ I have added a classic manual transmission and improvements from the original co
 
 *** 
 
-### Manual Transmission
+### Manual Transmission:
 
 If active, you need to engage the clutch before changing gears.
 
@@ -68,7 +68,7 @@ If active, you need to engage the clutch before changing gears.
 
 *** 
 
-### Car stalls
+### Car Stalls:
 
 The car stalls if its speed is too low and it's not in neutral gear.
 
@@ -78,7 +78,7 @@ The car stalls if its speed is too low and it's not in neutral gear.
 
 ## Engine
 
-### Engine ignition and starter
+### Engine Ignition and Starter:
 
 <p align="center">
 <img src="https://github.com/UniversalToolCompiler/UTC_ChaosVehiclesPlugin/blob/1.0-UE5.3/Resources/Gifs/StartnStopEngine.gif">
@@ -86,10 +86,10 @@ The car stalls if its speed is too low and it's not in neutral gear.
 
 *** 
 
-### Engine inertia driving wheels at low rpm
+### Engine Inertia Driving Wheels at Low RPM:
 
 <p align="center">
 <img src="https://github.com/UniversalToolCompiler/UTC_ChaosVehiclesPlugin/blob/1.0-UE5.3/Resources/Gifs/IdleEngineDrivingWheels.gif">
 </p>
 
-# Fixe from original
+# Fixe From Original
