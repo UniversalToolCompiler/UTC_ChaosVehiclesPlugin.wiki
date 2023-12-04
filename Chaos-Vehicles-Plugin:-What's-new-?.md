@@ -100,4 +100,4 @@ Initially, the engine speed was clamped from idle speed to max speed, causing th
 
 ### RPM blocked at neutral gear:
 
-This allows the engine speed to decrease when in neutral gear.
+Allow the engine speed to decrease when in neutral gear.
