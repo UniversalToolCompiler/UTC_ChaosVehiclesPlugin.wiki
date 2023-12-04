@@ -8,8 +8,6 @@ This plugin is based on the Chaos Vehicles Plugin from Epic Games. [Doc](https:/
 
 This is an open-source plugin created with UE5.3 under the MIT license. You can use, modify, and upgrade it as you wish.
 
-***
-
 # Visual
 
 ### Mechanical animations
