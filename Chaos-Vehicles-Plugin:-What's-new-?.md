@@ -58,7 +58,7 @@ I have added a classic manual transmission and improvements from the original co
 
 *** 
 
-### Manual Transmission:
+### Clutch:
 
 If active, you need to engage the clutch before changing gears.
 
