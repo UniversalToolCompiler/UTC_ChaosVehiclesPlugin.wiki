@@ -80,6 +80,8 @@ The car stalls if its speed is too low and it's not in neutral gear.
 
 ### Engine Ignition and Starter:
 
+Give the possibility to start or stop the engine restricted by transmission constraints.
+
 <p align="center">
 <img src="https://github.com/UniversalToolCompiler/UTC_ChaosVehiclesPlugin/blob/1.0-UE5.3/Resources/Gifs/StartnStopEngine.gif">
 </p>
@@ -87,6 +89,8 @@ The car stalls if its speed is too low and it's not in neutral gear.
 *** 
 
 ### Engine Inertia Driving Wheels at Low RPM:
+
+On deceleration, car locks at low speed: the car is driven by the engine idle speed.
 
 <p align="center">
 <img src="https://github.com/UniversalToolCompiler/UTC_ChaosVehiclesPlugin/blob/1.0-UE5.3/Resources/Gifs/IdleEngineDrivingWheels.gif">
