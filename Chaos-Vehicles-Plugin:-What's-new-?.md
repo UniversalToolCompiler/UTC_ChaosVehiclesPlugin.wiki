@@ -96,7 +96,7 @@ On deceleration, car locks at low speed: the car is driven by the engine idle sp
 <img src="https://github.com/UniversalToolCompiler/UTC_ChaosVehiclesPlugin/blob/1.0-UE5.3/Resources/Gifs/IdleEngineDrivingWheels.gif">
 </p>
 
-# Fixe From Original
+# Fixes From Original
 
 ### RPM clamping:
 
